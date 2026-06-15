@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Электрический мопед ФАЗАН</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/main.css" rel="stylesheet">
+</head>
+<body>
+    <div class="scroll-container">
+        <!-- Первая секция (полноэкранный фон) -->
+        <div class="section section-hero">
+            <img class="hero-background-image" src="/TemnayaFaza/imgs/фазан-на-лого.webp" alt="...">
+            <div class="dark-overlay"></div>
+            <div class="hero-content">
+                <h1 class="text-front-color1">Электрический мопед ФАЗАН</h1>
+                <p class="text-front-color2">Разработан инженерами, а не маркетологами.</p>
+            </div>
+        </div>
+
+        <!-- Бегущая строка -->
+        <div class="slider-container col-lg-6">
+            <div class="slider">
+                <!-- 7 оригинальных фото + дубликаты -->
+                <img src="/TemnayaFaza/imgs/1.jpg.webp" alt="Фото 1">
+                <img src="/TemnayaFaza/imgs/2.jpg.webp" alt="Фото 2">
+                <img src="/TemnayaFaza/imgs/3.jpg.webp" alt="Фото 3">
+                <img src="/TemnayaFaza/imgs/4.jpg.webp" alt="Фото 4">
+                <img src="/TemnayaFaza/imgs/5.jpg.webp" alt="Фото 5">
+                <img src="/TemnayaFaza/imgs/6.jpg.webp" alt="Фото 6">
+                <img src="/TemnayaFaza/imgs/7.jpg.webp" alt="Фото 7">
+                <img src="/TemnayaFaza/imgs/1.jpg.webp" alt="Фото 1">
+                <img src="/TemnayaFaza/imgs/2.jpg.webp" alt="Фото 2">
+                <img src="/TemnayaFaza/imgs/3.jpg.webp" alt="Фото 3">
+                <img src="/TemnayaFaza/imgs/4.jpg.webp" alt="Фото 4">
+                <img src="/TemnayaFaza/imgs/5.jpg.webp" alt="Фото 5">
+                <img src="/TemnayaFaza/imgs/6.jpg.webp" alt="Фото 6">
+                <img src="/TemnayaFaza/imgs/7.jpg.webp" alt="Фото 7">
+            </div>
+        </div>
+
+        <!-- Карточка: Стандартная комплектация -->
+        <div class="container d-flex justify-content-center mt-4">
+            <div class="bg-dark rounded-3 complectation-card" style="max-width: 1000px; width: 100%;">
+                <div class="row g-0 align-items-stretch">
+                    <div class="col-12 col-md-6">
+                        <img src="/TemnayaFaza/imgs/Стандартная_комплектация.webp"
+                             alt="Мопед ФАЗАН на снегу"
+                             class="img-fluid w-100 h-100 object-fit-cover complectation-image">
+                    </div>
+                    <div class="col-12 col-md-6 bg-color-niz d-flex flex-column">
+                        <div class="p-4 flex-grow-1 d-flex flex-column">
+                            <div class="text-center mt-3 mb-4">
+                                <h3>Стандартная комплектация</h3>
+                            </div>
+                            <div class="d-flex flex-column justify-content-center flex-grow-2">
+                                <div class="custom-color-discription text-center fs-4">Пиковая мощность - 1 500 Вт</div>
+                                <div class="custom-color-discription text-center fs-4">Скорость - 45 км/ч</div>
+                                <div class="custom-color-discription text-center fs-4">Запас хода - 50 км</div>
+                                <div class="custom-color-discription text-center fs-4">Масса - 37 кг</div>
+                            </div>
+                            <div class="mt-auto text-center">
+                                <div class="custom-next-moneys"><h3>167 000 рублей</h3></div>
+                                <button id="toggleBtn" class="custom-button mt-2">Показать контент</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Дополнительный контент (скрытый) -->
+        <div id="extraContent" class="extra-content-wrapper">
+            <!-- Заголовок "Комплектующие" -->
+            <div class="p-4 rounded-3 text-center">
+                <h1>Комплектующие:</h1>
+            </div>
+
+            <!-- Карточка: Рама любого цвета -->
+            <div class="container d-flex justify-content-center mt-4">
+                <div class="rounded-3 complectation-card" style="max-width: 1000px; width: 100%;">
+                    <div class="row g-0 align-items-stretch">
+                        <div class="col-12 col-md-6">
+                            <img src="/TemnayaFaza/imgs/Рама любого цвета.webp"
+                                 alt="Рама любого цвета"
+                                 class="img-fluid w-100 h-100 object-fit-cover complectation-image">
+                        </div>
+                        <div class="col-12 col-md-6 bg-color-niz d-flex flex-column">
+                            <div class="p-4 flex-grow-1 d-flex flex-column">
+                                <div class="text-center mt-3 mb-4">
+                                    <h3>Рама любого цвета</h3>
+                                </div>
+                                <div class="d-flex flex-column justify-content-center flex-grow-1">
+                                    <div class="custom-color-discription text-center fs-4">
+                                        багажник, подножка, дропауты,
+                                        крепления акб, съемный кареточный 
+                                        стакан, съемные дропауты
+                                    </div>
+                                </div>
+                                <div class="mt-auto text-center">
+                                    <div class="custom-next-moneys"><h3>46 900 рублей</h3></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Блок с двумя карточками (колеса) -->
+            <div class="container d-flex justify-content-center mt-4">
+                <div style="max-width: 1000px; width: 100%;">
+                    <!-- Заголовки "Переднее колесо" / "Заднее мотор-колесо" -->
+                    <div class="row mt-3">
+                        <div class="col-6 p-2 text-center">
+                            <h4>Переднее колесо:</h4>
+                        </div>
+                        <div class="col-6 p-2 text-center">
+                            <h4>Заднее мотор-колесо:</h4>
+                        </div>
+                    </div>
+
+                    <!-- Карточки колёс -->
+                    <div class="row g-2 mt-2">
+                        <div class="col-6 col-md-6">                            
+                            <div class="bg-white rounded-3 complectation-card h-100">
+                                <div class="complectation-image-wrapper">
+                                    <img src="/TemnayaFaza/imgs/передняя втулка.webp"
+                                         alt="Переднее колесо"
+                                         class="img-fluid w-100 complectation-image-top">
+                                </div>
+                                <div class="bg-color-niz p-4 d-flex flex-column">
+                                    <div>
+                                        <h3 class="text-center mb-3">Передняя втулка</h3>
+                                    </div>
+                                    <div class="custom-color-discription text-center fs-4">
+                                        На промподшипниках,
+                                        с креплением
+                                        дискового тормоза
+                                    </div>    
+                                    <div class="custom-next-moneys text-center mt-3">
+                                        <h3>1 200 рублей</h3>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-6">
+                            <div class="bg-white rounded-3 complectation-card h-100">
+                                <div class="complectation-image-wrapper">
+                                    <img src="/TemnayaFaza/imgs/motor.webp"
+                                         alt="Заднее мотор-колесо"
+                                         class="img-fluid w-100 complectation-image-top">
+                                </div>
+                                <div class="bg-color-niz p-4 d-flex flex-column">
+                                    <h3 class="text-center mb-3">Мотор</h3>
+                                   <div class="custom-color-discription text-center fs-4">
+                                    Редукторный, на косозубых шестернях.
+                                    Пиковая мощность 1 500 ватт.
+                                   </div>
+                                    <div class="custom-next-moneys text-center mt-3">
+                                        <h3>13 500 рублей</h3>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                            <!-- переднее -->
+                        <div class="row g-2 mt-2">
+                            <div class="col-6 col-md-6">                            
+                                <div class="bg-white rounded-3 complectation-card h-100">
+                                    <div class="complectation-image-wrapper">
+                                        <img src="/TemnayaFaza/imgs/Тормоза.webp"
+                                            alt="Тормоза"
+                                            class="img-fluid w-100 complectation-image-top">
+                                    </div>
+                                    <div class="bg-color-niz p-4 d-flex flex-column">
+                                        <div>
+                                            <h3 class="text-center mb-3">Тормоза</h3>
+                                        </div>
+                                        <div class="custom-color-discription text-center fs-4">
+                                            Дисковые, гидравлические.
+                                            Полный комплект
+                                        </div>    
+                                        <div class="custom-next-moneys text-center mt-3">
+                                            <h3>3 200 рублей</h3>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!--Заднее-->
+                            <div class="col-6 col-md-6">
+                                <div class="bg-white rounded-3 complectation-card h-100">
+                                    <div class="complectation-image-wrapper">
+                                        <img src="/TemnayaFaza/imgs/трещотка.webp"
+                                            alt="трещотка"
+                                            class="img-fluid w-100 complectation-image-top">
+                                    </div>
+                                    <div class="bg-color-niz p-4 d-flex flex-column">
+                                        <h3 class="text-center mb-3">Трещотка</h3>
+                                    <div class="custom-color-discription text-center fs-4">
+                                        7 скоростей
+                                    </div>
+                                        <div class="custom-next-moneys text-center mt-3">
+                                            <h3>550 рублей</h3>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                    </div>
+                    <div class="col-12 p-4 text-center ">
+                        <h3>Оба колеса</h3>
+                    </div>
+                    <!--Оба колеса-->
+                    <div class="container d-flex justify-content-center mt-4">
+                    <div class="rounded-3 complectation-card" style="max-width: 1000px; width: 100%;">
+                        <div class="row g-0 align-items-stretch">
+                            <div class="col-12 col-md-6">
+                                <img src="/TemnayaFaza/imgs/Обод.webp"
+                                    alt="Рама любого цвета"
+                                    class="img-fluid w-100 h-100 object-fit-cover complectation-image">
+                            </div>
+                            <div class="col-12 col-md-6 bg-color-niz d-flex flex-column">
+                                <div class="p-4 flex-grow-1 d-flex flex-column">
+                                    <div class="text-center mt-3 mb-4">
+                                        <h3>Обод</h3>
+                                    </div>
+                                    <div class="d-flex flex-column justify-content-center flex-grow-1">
+                                        <div class="custom-color-discription text-center fs-4">
+                                            Широкий, с повышенной прочностью.
+                                            Пистонированный, анодированный.
+                                        </div>
+                                    </div>
+                                    <div class="mt-auto text-center">
+                                        <div class="custom-next-moneys"><h3>3 500 рублей</h3></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="container d-flex justify-content-center mt-4">
+                        <div class="rounded-3 complectation-card" style="max-width: 1000px; width: 100%;">
+                            <div class="row g-0 align-items-stretch">
+                                <div class="col-12 col-md-6">
+                                    <img src="/TemnayaFaza/imgs/Спицы и ниппели.webp"
+                                        alt="Спицы и ниппели"
+                                        class="img-fluid w-100 h-100 object-fit-cover complectation-image">
+                                </div>
+                                <div class="col-12 col-md-6 bg-color-niz d-flex flex-column">
+                                    <div class="p-4 flex-grow-1 d-flex flex-column">
+                                        <div class="text-center mt-3 mb-4">
+                                            <h3>Спицы и ниппели</h3>
+                                        </div>
+                                        <div class="d-flex flex-column justify-content-center flex-grow-1">
+                                            <div class="custom-color-discription text-center fs-4">
+                                                Спицы толстые, 12G из нержавейки.
+                                                Ниппели латунные. Комплект 36 шт.
+                                            </div>
+                                        </div>
+                                        <div class="mt-auto text-center">
+                                            <div class="custom-next-moneys"><h3>1 200 рублей</h3></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="container d-flex justify-content-center mt-4">
+                        <div class="rounded-3 complectation-card" style="max-width: 1000px; width: 100%;">
+                            <div class="row g-0 align-items-stretch">
+                                <div class="col-12 col-md-6">
+                                    <img src="/TemnayaFaza/imgs/Услуга спицевания.webp"
+                                        alt="Услуга спицевания"
+                                        class="img-fluid w-100 h-100 object-fit-cover complectation-image">
+                                </div>
+                                <div class="col-12 col-md-6 bg-color-niz d-flex flex-column">
+                                    <div class="p-4 flex-grow-1 d-flex flex-column">
+                                        <div class="text-center mt-3 mb-4">
+                                            <h3>Услуга спицевания</h3>
+                                        </div>
+                                        <div class="d-flex flex-column justify-content-center flex-grow-1">
+                                            <div class="custom-color-discription text-center fs-4">
+                                                Сборка колеса и выравнивание на
+                                                специальном станке
+                                            </div>
+                                        </div>
+                                        <div class="mt-auto text-center">
+                                            <div class="custom-next-moneys"><h3>1 500 рублей</h3></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    
+                </div>
+
+                </div>
+
+                </div>
+            </div>
+        </div> <!-- закрывается extraContent -->
+    </div> <!-- закрывается scroll-container -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        const btn = document.getElementById('toggleBtn');
+        const extraBlock = document.getElementById('extraContent');
+        btn.addEventListener('click', function() {
+            extraBlock.classList.toggle('show');
+            const isShown = extraBlock.classList.contains('show');
+            btn.textContent = isShown ? 'Скрыть контент' : 'Показать контент';
+            btn.classList.toggle('active', isShown);
+        });
+    </script>
+</body>
+</html>

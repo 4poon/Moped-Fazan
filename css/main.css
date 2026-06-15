@@ -1,0 +1,230 @@
+/* --- Основные настройки --- */
+body {
+    background-color: #ededed;
+}
+
+/* Контейнер прокрутки (исправлен для мобильных) */
+.scroll-container {
+    min-height: 100vh;      /* вместо height: 100vh – позволяет прокручивать */
+    overflow-y: auto;
+}
+
+/* Полноэкранные секции (если нужны) */
+.section {
+    height: 100vh;
+    position: relative;
+    overflow: hidden;
+}
+.section-hero {
+    background-color: #000;
+}
+.hero-background-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.dark-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    pointer-events: none;
+}
+.hero-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    width: 90%;
+    max-width: 800px;
+    z-index: 2;
+    color: white;
+}
+.text-front-color1 { font-size: 3rem; margin-bottom: 1rem; }
+.text-front-color2 { font-size: 1.5rem; }
+
+/* --- Слайдер (бегущая строка) --- */
+.slider-container {
+    width: 100%;
+    overflow: hidden;
+    padding: 20px 0;
+    background: #ffffff;
+}
+.slider {
+    display: flex;
+    gap: 20px;
+    width: max-content;
+    animation: scroll 20s linear infinite;
+}
+.slider img {
+    width: 300px;
+    height: auto;
+    flex-shrink: 0;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.slider img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+    z-index: 10;
+}
+@keyframes scroll {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+}
+.slider:hover {
+    animation-play-state: paused;
+}
+@media (max-width: 768px) {
+    .slider img { width: calc(50vw - 30px); }
+}
+@media (min-width: 1200px) {
+    .slider img { width: 350px; }
+}
+
+/* --- Карточки (общие стили) --- */
+.complectation-card {
+    transition: box-shadow 0.3s ease;
+    overflow: hidden;
+    max-width: 480px;
+    margin: 0 auto;
+}
+.complectation-card:hover {
+    box-shadow: 0 20px 30px -10px rgba(0, 0, 0, 0.5);
+}
+.complectation-card:hover .complectation-image {
+    transform: scale(1.05);
+    transition: transform 0.3s ease;
+}
+.complectation-image {
+    min-height: 250px;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+    height: 150px;
+}
+.complectation-card .row {
+    height: auto;
+}
+.bg-color-niz {
+    background-color: #ffffff;
+}
+.custom-color-discription {
+    color: #5b5b5b;
+}
+
+.custom-next-moneys {
+    color: #1f1f1f;
+}
+.custom-next-moneys h3 {
+    text-shadow: 0 2px 3px rgba(0, 0, 0, 0.3);
+}
+
+/* Для карточек с фото сверху */
+.complectation-image-top {
+    height: 240px;
+    object-fit: cover;
+    border-radius: 0.5rem 0.5rem 0 0;
+}
+.complectation-card .bg-color-niz {
+    flex: 1;
+}
+@media (max-width: 768px) {
+    .complectation-image-top { height: 180px; }
+}
+
+/* Кнопка */
+.custom-button {
+    background-color: #212529;
+    color: white;
+    border: none;
+    border-radius: 15px;
+    padding: 10px 20px;
+    margin-top: 15px;
+    font-size: 1rem;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    transition: background-color 0.3s ease, transform 0.1s ease;
+    z-index: 1;
+}
+.custom-button::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.8), transparent);
+    transition: left 0.5s ease;
+    z-index: -1;
+}
+.custom-button:hover::before { left: 100%; }
+.custom-button.active {
+    background-color: #6c757d;
+    color: #f8f9fa;
+}
+.custom-button:active { transform: scale(0.97); }
+
+/* Блок дополнительного контента (скрытый) */
+.extra-content-wrapper {
+    max-height: 0;
+    opacity: 0;
+    overflow: hidden;
+    transition: max-height 0.8s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.5s ease, margin 0.3s ease;
+    margin: 0 auto 20px auto;
+    padding: 0 15px;
+    background: transparent;
+    width: 100%;
+    max-width: 1000px;
+}
+.extra-content-wrapper.show {
+    max-height: 2000px;   /* достаточно для всего контента */
+    opacity: 1;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+/* Мобильные устройства (до 768px) */
+@media (max-width: 767.98px) {
+    /* Карточки колёс — гарантируем ширину 100% */
+    .complectation-card {
+        width: 100% !important;
+        max-width: 100% !important;
+        margin: 0 auto;
+    }
+    
+    /* Заголовки "Переднее колесо:" и "Заднее мотор-колесо:" друг под другом */
+    .d-flex.justify-content-between.flex-wrap {
+        flex-direction: column !important;
+        align-items: center;
+        gap: 0.5rem;
+    }
+    
+    /* Убираем фиксированную ширину 48% у заголовков */
+    .d-flex.justify-content-between.flex-wrap > div {
+        width: 100% !important;
+        text-align: center;
+    }
+    
+    /* Отступы между карточками */
+    .row.g-4 {
+        --bs-gutter-y: 1.5rem;
+    }
+    
+    /* Изображения в карточках — чтобы не были слишком высокими */
+    .complectation-image-top {
+        height: 200px; /* или auto, если хотите по содержимому */
+    }
+}
+
+@media (max-width: 767.98px) {
+    .fs-4 {
+        font-size: 1rem !important;  /* или любой другой нужный размер */
+    }
+}
